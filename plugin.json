@@ -1,0 +1,17 @@
+{
+  "name": "mob-kotlin-jetpack-compose",
+  "displayName": "Modern Android UI with Kotlin, Jetpack Compose, and StateFlow (Giao diện Android Hiện đại với Kotlin, Jetpack Compose và StateFlow)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-kotlin-jetpack-compose",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Modern Android UI with Kotlin, Jetpack Compose, and StateFlow | Giao diện Android Hiện đại với Kotlin, Jetpack Compose và StateFlow - Kiến trúc giao diện Android hiện đại bằng Jetpack",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-kotlin-jetpack-compose (Giao diện Android Hiện đại với Kotlin, Jetpack Compose và StateFlow) to my current task",
+    "Validate inputs and checklist for mob-kotlin-jetpack-compose"
+  ]
+}
